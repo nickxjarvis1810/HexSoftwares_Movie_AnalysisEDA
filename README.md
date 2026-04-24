@@ -59,10 +59,15 @@ Functions such as `info()` and `describe()` were used to understand the structur
 - Box plot to analyze spread and detect outliers  
 - Bar chart to identify most frequent genres  
 
-### 6. Insights
-- Most movies fall within a moderate rating range  
-- A small number of movies have very high ratings  
-- Certain genres appear more frequently than others  
+---
+
+## Insights
+
+- The majority of movies have ratings concentrated within a moderate range, indicating a clustering around average-quality films  
+- Very high-rated movies are relatively rare, suggesting that exceptional ratings are uncommon  
+- The distribution of ratings is slightly skewed, with fewer movies achieving extreme values  
+- Certain genres appear more frequently, reflecting common trends in movie production  
+- Popular genres tend to dominate the dataset, indicating audience and industry preferences  
 
 ---
 
