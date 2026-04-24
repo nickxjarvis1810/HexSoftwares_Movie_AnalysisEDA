@@ -1,97 +1,99 @@
-# 🎬 Movie Rating Analysis and Visualization
+# Movie Rating Analysis and Visualization
 
-This project focuses on analyzing and visualizing movie ratings using Python. The goal is to extract meaningful insights from a movie dataset through data cleaning, statistical analysis, and visual representation.
+## Introduction
 
----
-
-## 📊 Project Objectives
-
-- Clean and preprocess the dataset
-- Calculate summary statistics (mean, median, mode)
-- Visualize rating distribution using graphs
-- Identify top-rated movies
-- Analyze most frequent genres
-- Present findings using a simple dashboard (Jupyter Notebook)
+This project focuses on analyzing and visualizing movie rating data using Python. The objective is to explore patterns in ratings, perform statistical analysis, and derive meaningful insights from the dataset.
 
 ---
 
-## 🛠️ Technologies Used
+## Objectives
 
-- Python
-- Pandas
-- Matplotlib
-- Jupyter Notebook
-
----
-
-## 📂 Dataset
-
-The dataset contains movie information including:
-- Title
-- Ratings (vote_average)
-- Genres
+- Clean and preprocess the dataset  
+- Perform exploratory data analysis (EDA)  
+- Calculate summary statistics (mean, median, mode)  
+- Visualize rating distributions  
+- Identify top-rated movies  
+- Analyze genre distribution  
+- Present insights using visualizations  
 
 ---
 
-## 🔍 Steps Performed
+## Dataset
 
-1. **Data Loading**
-   - Imported dataset using Pandas
+The dataset contains information about movies, including:
 
-2. **Data Cleaning**
-   - Selected relevant columns
-   - Removed missing values
-   - Removed duplicate records
-
-3. **Exploratory Data Analysis**
-   - Used `info()` and `describe()` to understand data
-
-4. **Statistical Analysis**
-   - Calculated mean, median, and mode of ratings
-
-5. **Visualization**
-   - Histogram for rating distribution
-   - Box plot for outlier detection
-   - Bar chart for genre distribution
-
-6. **Insights**
-   - Identified top-rated movies
-   - Analyzed most common genres
+- Title  
+- Rating (vote_average)  
+- Genres  
 
 ---
 
-## 📈 Key Insights
+## Tools and Technologies
 
-- Most movie ratings are concentrated in a specific range
-- Some movies have significantly higher ratings (outliers)
-- Certain genres appear more frequently than others
-
----
-
-## 📊 Dashboard
-
-A simple dashboard was created using Jupyter Notebook visualizations to display:
-- Rating distribution
-- Top movies
-- Genre trends
+- Python  
+- Pandas  
+- Matplotlib  
+- Jupyter Notebook  
 
 ---
 
-## 📁 Output
+## Steps Performed
 
-- Cleaned dataset (`cleaned_movies.csv`)
-- Visualizations and analysis in notebook
+### 1. Data Loading
+The dataset was loaded using Pandas and initial inspection was performed using functions like `head()`.
+
+### 2. Data Understanding
+Functions such as `info()` and `describe()` were used to understand the structure, data types, and statistical properties of the dataset.
+
+### 3. Data Cleaning
+- Selected relevant columns: title, vote_average, and genres  
+- Removed missing values  
+- Removed duplicate records  
+
+### 4. Statistical Analysis
+- Calculated mean, median, and mode of movie ratings  
+- Analyzed the overall distribution of ratings  
+
+### 5. Data Visualization
+- Histogram to visualize rating distribution  
+- Box plot to analyze spread and detect outliers  
+- Bar chart to identify most frequent genres  
+
+### 6. Insights
+- Most movies fall within a moderate rating range  
+- A small number of movies have very high ratings  
+- Certain genres appear more frequently than others  
 
 ---
 
-## 🚀 How to Run
+## Results
 
-1. Open Jupyter Notebook
-2. Run the notebook file
-3. Ensure `movies.csv` is in the same directory
+The analysis provides a clear understanding of rating trends and genre distribution. Visualizations help in identifying patterns and interpreting the data effectively.
 
 ---
 
-## 👨‍💻 Author
+## Files in Repository
 
-- Your Name
+- movie_analysis.ipynb – Jupyter Notebook containing the complete analysis  
+- movies.csv – Original dataset  
+- cleaned_movies.csv – Cleaned dataset  
+
+---
+
+## How to Run
+
+1. Open the Jupyter Notebook  
+2. Ensure the dataset file is in the same directory  
+3. Run all cells sequentially  
+
+---
+
+## Conclusion
+
+This project demonstrates the process of data cleaning, analysis, and visualization using Python. It highlights how raw data can be transformed into meaningful insights through structured analysis.
+
+---
+
+## Author
+
+Nikunj Sinha
